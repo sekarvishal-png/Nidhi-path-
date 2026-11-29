@@ -4,7 +4,7 @@ const path = require("path");
 const { evaluate, validateInput, emi } = require("./backend/eligibility");
 const BANKS = require("./backend/data/banks");
 
-const STATIC_ROOT = path.join(__dirname, "public");
+const PUBLIC = path.join(__dirname, "public");
 const PORT = Number(process.env.PORT) || 5500;
 
 const MIME_TYPES = {
@@ -121,20 +121,25 @@ function createServer() {
       return sendJson(response, 405, { error: "Method not allowed" });
     }
 
-    let relativePath = decodeURIComponent(url.pathname);
+    let relativePath;
+    try {
+      relativePath = decodeURIComponent(url.pathname);
+    } catch {
+      return sendJson(response, 400, { error: "Bad request" });
+    }
     if (relativePath === "/index (2).html") {
       response.writeHead(308, { Location: "/" });
       return response.end();
     }
     if (relativePath === "/") relativePath = "/index.html";
-    const filePath = path.resolve(STATIC_ROOT, `.${relativePath}`);
-    if (!filePath.startsWith(`${STATIC_ROOT}${path.sep}`)) {
+    const filePath = path.resolve(PUBLIC, `.${relativePath}`);
+    if (!filePath.startsWith(PUBLIC + path.sep)) {
       return sendJson(response, 403, { error: "Forbidden" });
     }
 
     fs.readFile(filePath, (error, content) => {
       if (error) {
-        if (error.code === "ENOENT") return sendJson(response, 404, { error: "Not found" });
+        if (error.code === "ENOENT" || error.code === "EISDIR") return sendJson(response, 404, { error: "Not found" });
         return sendJson(response, 500, { error: "Unable to read file" });
       }
       response.writeHead(200, {
