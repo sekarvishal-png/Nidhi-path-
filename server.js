@@ -163,4 +163,3 @@ module.exports = server;
 module.exports.createServer = createServer;
 module.exports.calculateBankComparison = calculateBankComparison;
 
-module.exports = { createServer, calculateBankComparison };
