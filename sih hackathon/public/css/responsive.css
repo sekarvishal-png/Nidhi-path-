@@ -1,0 +1,8 @@
+@media print {
+    header, footer, #check form, .btn, .lang-toggle, nav { display: none !important; }
+    section { padding: 0; }
+  }
+  @media (max-width: 640px) {
+    nav a { display: none; }
+    section { padding: 3rem 1rem; }
+  }

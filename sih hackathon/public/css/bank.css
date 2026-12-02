@@ -1,0 +1,4 @@
+.bank-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  .bank-table th, .bank-table td { text-align: left; padding: .55rem .5rem; border-bottom: 1px solid #e3e3ea; vertical-align: top; }
+  footer { background: var(--navy); color: #c9cde0; padding: 2rem 1.5rem; text-align: center; font-size: .9rem; }
+  footer .brand { color: var(--lime); }
