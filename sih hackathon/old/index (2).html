@@ -247,53 +247,7 @@
   <div class="eyebrow" data-i18n="bankEyebrow">Compare banks</div>
   <h2 data-i18n="bankH2">Compare education and business loan rates by bank</h2>
   <p class="notice" data-i18n="bankNote">Official rates are marked. Other rates are unofficial, come from third-party sites, and may vary. Check each bank before you apply.</p>
-  <div class="card">
-    <div class="form-row">
-      <div>
-        <label for="bankAmount" data-i18n="bankAmount">Loan amount (₹)</label>
-        <input id="bankAmount" type="number" min="10000" step="10000" value="400000">
-      </div>
-      <div>
-        <label for="bankTenure" data-i18n="bankTenure">Repayment period (years)</label>
-        <input id="bankTenure" type="number" min="1" max="15" value="10">
-      </div>
-    </div>
-    <button class="btn btn-dark" type="button" id="bankCompareBtn" data-i18n="bankCompareBtn">Compare</button>
-  </div>
   <div id="bankResults" aria-live="polite"></div>
-  <div class="card">
-    <h3 data-i18n="bankAddTitle">Add or update a bank</h3>
-    <form id="bankForm" novalidate>
-      <div class="form-row">
-        <div>
-          <label for="bankName" data-i18n="bankAddName">Bank name</label>
-          <input id="bankName" type="text">
-        </div>
-        <div>
-          <label for="bankEduMin" data-i18n="bankAddEduMin">Education: lowest rate (% p.a.)</label>
-          <input id="bankEduMin" type="number" min="0" max="30" step="0.01">
-        </div>
-        <div>
-          <label for="bankEduMax" data-i18n="bankAddEduMax">Education: highest rate (% p.a.)</label>
-          <input id="bankEduMax" type="number" min="0" max="30" step="0.01">
-        </div>
-        <div>
-          <label for="bankBizMin" data-i18n="bankAddBizMin">Business: lowest rate (% p.a.)</label>
-          <input id="bankBizMin" type="number" min="0" max="30" step="0.01">
-        </div>
-        <div>
-          <label for="bankBizMax" data-i18n="bankAddBizMax">Business: highest rate (% p.a.)</label>
-          <input id="bankBizMax" type="number" min="0" max="30" step="0.01">
-        </div>
-        <div>
-          <label for="bankSource" data-i18n="bankAddSource">Source link</label>
-          <input id="bankSource" type="url" placeholder="https://">
-        </div>
-      </div>
-      <button class="btn btn-dark" type="submit" data-i18n="bankAddBtn">Add to comparison</button>
-      <div id="bankError" class="error" role="alert"></div>
-    </form>
-  </div>
 </section>
 
 <footer>
@@ -435,18 +389,11 @@
       navBanks: "Compare banks",
       bankEyebrow: "Compare banks", bankH2: "Compare education and business loan rates by bank",
       bankNote: "Official rates are marked. Other rates are unofficial, come from third-party sites, and may vary. Check each bank before you apply.",
-      bankAmount: "Loan amount (₹)", bankTenure: "Repayment period (years)", bankCompareBtn: "Compare",
       bankInputError: "Enter a loan amount above zero and a repayment period from 1 to 15 years.",
       bankResultsTitle: "Bank comparison",
       bankColBank: "Bank", bankColEdu: "Education loan rate", bankColBiz: "Business loan rate", bankColAvg: "Average", bankColEmi: "Monthly EMI (education, at average)", bankColSource: "Source",
       bankNotFound: "Not found yet", bankNA: "n/a", bankOnwards: "onwards", bankOfficial: "Official", bankUnofficial: "Unofficial",
       bankDisclaimer: "Unofficial rates may vary and are not confirmed by the bank. Averages are the midpoint of each range unless an official mean is given. A bank marked n/a has only a starting rate, so no average is calculated.",
-      bankAddTitle: "Add or update a bank", bankAddName: "Bank name",
-      bankAddEduMin: "Education: lowest rate (% p.a.)", bankAddEduMax: "Education: highest rate (% p.a.)",
-      bankAddBizMin: "Business: lowest rate (% p.a.)", bankAddBizMax: "Business: highest rate (% p.a.)",
-      bankAddSource: "Source link", bankAddBtn: "Add to comparison",
-      bankErrName: "Enter the bank name.", bankErrRate: "Enter at least one education or business rate range.",
-      bankErrRange: "Enter both rates for each range. Rates must be between 0 and 30, and the lowest must not exceed the highest.",
       langToggle: "தமிழ்",
       navProblem: "Problem", navHow: "How it works", navCheck: "Check eligibility", navTrust: "Trust", navImpact: "Impact", navSources: "Sources",
       heroEyebrow: "Apex Mystic Summit 2026 · SIH26092", heroTitle: "NidhiPath AI",
@@ -512,18 +459,11 @@
       navBanks: "வங்கிகளை ஒப்பிடவும்",
       bankEyebrow: "வங்கிகளை ஒப்பிடவும்", bankH2: "வங்கி வாரியாக கல்வி மற்றும் தொழில் கடன் வட்டியை ஒப்பிடவும்",
       bankNote: "அதிகாரபூர்வ வட்டிகள் குறிக்கப்பட்டுள்ளன. மற்றவை அதிகாரபூர்வமற்றவை, மூன்றாம் தரப்பு தளங்களிலிருந்து வந்தவை, மாறக்கூடும். விண்ணப்பிக்கும் முன் ஒவ்வொரு வங்கியையும் சரிபார்க்கவும்.",
-      bankAmount: "கடன் தொகை (₹)", bankTenure: "திருப்பிச் செலுத்தும் காலம் (ஆண்டுகள்)", bankCompareBtn: "ஒப்பிடவும்",
       bankInputError: "Enter a loan amount above zero and a repayment period from 1 to 15 years.",
       bankResultsTitle: "வங்கி ஒப்பீடு",
       bankColBank: "வங்கி", bankColEdu: "கல்விக் கடன் வட்டி", bankColBiz: "தொழில் கடன் வட்டி", bankColAvg: "சராசரி", bankColEmi: "மாதத் தவணை (கல்வி, சராசரியில்)", bankColSource: "ஆதாரம்",
       bankNotFound: "இன்னும் கிடைக்கவில்லை", bankNA: "பொருந்தாது", bankOnwards: "முதல்", bankOfficial: "அதிகாரபூர்வ", bankUnofficial: "அதிகாரபூர்வமற்றது",
       bankDisclaimer: "அதிகாரபூர்வமற்ற வட்டிகள் மாறக்கூடும்; வங்கி உறுதிப்படுத்தவில்லை. சராசரி என்பது ஒவ்வொரு வரம்பின் நடுப்புள்ளி; அதிகாரபூர்வ சராசரி கொடுக்கப்பட்டிருந்தால் அது. பொருந்தாது என்று குறிக்கப்பட்ட வங்கிக்கு தொடக்க வட்டி மட்டுமே உள்ளது.",
-      bankAddTitle: "வங்கியைச் சேர்க்கவும் அல்லது புதுப்பிக்கவும்", bankAddName: "வங்கியின் பெயர்",
-      bankAddEduMin: "கல்வி: குறைந்த வட்டி (ஆண்டுக்கு %)", bankAddEduMax: "கல்வி: அதிக வட்டி (ஆண்டுக்கு %)",
-      bankAddBizMin: "தொழில்: குறைந்த வட்டி (ஆண்டுக்கு %)", bankAddBizMax: "தொழில்: அதிக வட்டி (ஆண்டுக்கு %)",
-      bankAddSource: "ஆதார இணைப்பு", bankAddBtn: "ஒப்பீட்டில் சேர்க்கவும்",
-      bankErrName: "Enter the bank name.", bankErrRate: "Enter at least one education or business rate range.",
-      bankErrRange: "Enter both rates for each range. Rates must be between 0 and 30, and the lowest must not exceed the highest.",
       langToggle: "English",
       navProblem: "சிக்கல்", navHow: "எப்படி செயல்படுகிறது", navCheck: "தகுதி சரிபார்ப்பு", navTrust: "நம்பிக்கை", navImpact: "தாக்கம்", navSources: "ஆதாரங்கள்",
       heroEyebrow: "அபெக்ஸ் மிஸ்டிக் உச்சி மாநாடு 2026 · SIH26092", heroTitle: "நிதிபாத் AI",
@@ -767,12 +707,8 @@
   function renderBanks() {
     const out = document.getElementById("bankResults");
     if (!out) return;
-    const amount = Number(document.getElementById("bankAmount")?.value);
-    const years = Number(document.getElementById("bankTenure")?.value);
-    if (!(amount > 0) || !(years >= 1 && years <= 15)) {
-      out.innerHTML = `<p class="error">${t("bankInputError")}</p>`;
-      return;
-    }
+    const amount = 400000;
+    const years = 10;
     const rows = BANKS.map(b => {
       const e = b.edu, z = b.biz;
       const emiCell = e && e.avg !== null ? fmt(emi(amount, e.avg, years)) : `<span class="muted">${t("bankNA")}</span>`;
@@ -803,39 +739,6 @@
         <p class="muted">${t("bankDisclaimer")}</p>
       </div>`;
   }
-
-  document.getElementById("bankCompareBtn")?.addEventListener("click", renderBanks);
-
-  document.getElementById("bankForm")?.addEventListener("submit", e => {
-    e.preventDefault();
-    const err = document.getElementById("bankError");
-    const name = document.getElementById("bankName").value.trim();
-    const v = id => document.getElementById(id).value;
-    const eduMin = v("bankEduMin"), eduMax = v("bankEduMax"), bizMin = v("bankBizMin"), bizMax = v("bankBizMax");
-    const source = document.getElementById("bankSource").value.trim();
-    if (!name) { err.textContent = t("bankErrName"); return; }
-    const pair = (a, b) => {
-      if (a === "" && b === "") return null;
-      if (a === "" || b === "") return "incomplete";
-      const lo = Number(a), hi = Number(b);
-      if (lo < 0 || hi > 30 || lo > hi) return "range";
-      return { min: lo, max: hi, avg: (lo + hi) / 2, status: "unofficial", source, note: "Added on this page (unofficial)." };
-    };
-    const edu = pair(eduMin, eduMax), biz = pair(bizMin, bizMax);
-    if (edu === "incomplete" || biz === "incomplete" || edu === "range" || biz === "range") { err.textContent = t("bankErrRange"); return; }
-    if (!edu && !biz) { err.textContent = t("bankErrRate"); return; }
-    const existing = BANKS.find(b => b.name.toLowerCase() === name.toLowerCase());
-    if (existing) {
-      if (edu) existing.edu = edu;
-      if (biz) existing.biz = biz;
-      if (existing.edu && source) existing.edu.source = source;
-    } else {
-      BANKS.push({ name, edu: edu || null, biz: biz || null });
-    }
-    err.textContent = "";
-    e.target.reset();
-    renderBanks();
-  });
 
   renderBanks();
 
