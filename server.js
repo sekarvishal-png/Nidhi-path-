@@ -151,10 +151,16 @@ function createServer() {
   });
 }
 
+const server = createServer();
+
 if (require.main === module) {
-  createServer().listen(PORT, "127.0.0.1", () => {
+  server.listen(PORT, "127.0.0.1", () => {
     console.log(`NidhiPath AI backend listening at http://127.0.0.1:${PORT}`);
   });
 }
+
+module.exports = server;
+module.exports.createServer = createServer;
+module.exports.calculateBankComparison = calculateBankComparison;
 
 module.exports = { createServer, calculateBankComparison };
